@@ -6,6 +6,15 @@ Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 ## [3.17.0] - 2026-12-27
 
+### Automated Daily Build
+- Verified components: Prometheus `3.17.0`, Prometheus Commit `09044a3c117f`, Go `1.27.5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (16 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/prometheus@sha256:d9e4d1e2ecd0528a1cf74f2499a25e1f4b9ce2575556c7de80fde80b0b597d39` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+## [3.17.0] - 2026-12-27
+
 ### Initial Hardened Multi-Arch Release
 - Added hardened, source-built, rootless multi-arch (`linux/amd64`, `linux/arm64`) Prometheus (`3.17.0`) image on Debian 13 (`trixie-slim`).
 - Compiled `prometheus` (with SHA-256 verified embedded Web UI assets) and `promtool` from pinned `prometheus/prometheus` Go source (`CGO_ENABLED=0`, `-trimpath`, `-ldflags="-s -w"`), minimal runtime packages (`ca-certificates`, `tzdata`), native `USER 10001:10001` (`prometheus`), `WORKDIR /prometheus`, `VOLUME ["/prometheus"]`, `EXPOSE 9090/tcp`, `HEALTHCHECK` using `/usr/local/bin/promtool check healthy`, and flattened `FROM scratch` final stage for 100% Dive efficiency.

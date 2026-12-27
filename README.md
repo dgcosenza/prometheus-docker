@@ -59,12 +59,17 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | Prometheus | `3.17.0` |
 | Prometheus Commit | `09044a3c117f` |
 | Go | `1.27.5` |
-| Base OS | `Debian 13 (trixie-slim)` |
+| Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Compressed size (per arch) | `pending` |
+| Compressed size (per arch) | `amd64: 93.7 MB, arm64: 88.0 MB` |
 | Last verified build (UTC) | `2026-12-27` |
+| Published multi-arch digest | `dgcosenza/prometheus@sha256:d9e4d1e2ecd0528a1cf74f2499a25e1f4b9ce2575556c7de80fde80b0b597d39` |
+| GHCR mirror | `ghcr.io/dgcosenza/prometheus@sha256:d9e4d1e2ecd0528a1cf74f2499a25e1f4b9ce2575556c7de80fde80b0b597d39` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/prometheus@sha256:d9e4d1e2ecd0528a1cf74f2499a25e1f4b9ce2575556c7de80fde80b0b597d39` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (0 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
+
+Currently tracked upstream-unfixed findings (no fix released): `CVE-2025-69720`, `CVE-2026-119373`, `CVE-2026-119374`, `CVE-2026-119379`, `CVE-2026-119586`, `CVE-2026-146838`, `CVE-2026-154739`, `CVE-2026-154740`, `CVE-2026-16742`, `CVE-2026-54369` (+6 more in CI artifacts).
 <!-- versions:end -->
 
 ---
