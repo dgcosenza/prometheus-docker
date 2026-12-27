@@ -64,9 +64,9 @@ A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** con
 | Architectures | `linux/amd64, linux/arm64` |
 | Compressed size (per arch) | `amd64: 93.7 MB, arm64: 88.0 MB` |
 | Last verified build (UTC) | `2026-12-27` |
-| Published multi-arch digest | `dgcosenza/prometheus@sha256:d9e4d1e2ecd0528a1cf74f2499a25e1f4b9ce2575556c7de80fde80b0b597d39` |
-| GHCR mirror | `ghcr.io/dgcosenza/prometheus@sha256:d9e4d1e2ecd0528a1cf74f2499a25e1f4b9ce2575556c7de80fde80b0b597d39` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/prometheus@sha256:d9e4d1e2ecd0528a1cf74f2499a25e1f4b9ce2575556c7de80fde80b0b597d39` |
+| Published multi-arch digest | `dgcosenza/prometheus@sha256:a3814aa8f81e38c8fb103542f0d418bb7c6095265501b6af38a06f7f8bb5ceac` |
+| GHCR mirror | `ghcr.io/dgcosenza/prometheus@sha256:a3814aa8f81e38c8fb103542f0d418bb7c6095265501b6af38a06f7f8bb5ceac` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/prometheus@sha256:a3814aa8f81e38c8fb103542f0d418bb7c6095265501b6af38a06f7f8bb5ceac` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (16 upstream-unfixed) |
 
