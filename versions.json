@@ -1,0 +1,34 @@
+{
+  "image": "dgcosenza/prometheus",
+  "upstream_name": "prometheus/prometheus",
+  "upstream_license": "Apache-2.0",
+  "packaging_license": "MIT",
+  "upstream_version": "3.17.0",
+  "upstream_commit": "09044a3c117f4690a75518ae0ef591a9c7181939",
+  "changelog_version": "3.17.0",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "sizes_mb": {
+    "amd64": "pending",
+    "arm64": "pending"
+  },
+  "signed": true,
+  "slsa_provenance": true,
+  "components": {
+    "Prometheus": "3.17.0",
+    "Prometheus Commit": "09044a3c117f4690a75518ae0ef591a9c7181939",
+    "Go": "1.27.5",
+    "Base OS": "Debian 13 (trixie-slim)"
+  },
+  "base_image": "debian:trixie-slim",
+  "base_digest": "sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979",
+  "debian_version": "13",
+  "build_date": "2026-12-27",
+  "built_at_utc": "",
+  "image_digest": "",
+  "ghcr_digest": "",
+  "fixable_critical_high": 0,
+  "unfixed_cves": []
+}
