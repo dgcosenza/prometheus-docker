@@ -99,12 +99,15 @@ UI_HTML="$(curl -fsSL "${BASE_URL}/graph")"
 grep -qi "Prometheus" <<< "$UI_HTML"
 ASSET_PATH="$(grep -oE '(src|href)="[^"]+\.(js|css)"' <<< "$UI_HTML" | head -n 1 | sed -E 's/^(src|href)="([^"]+)"/\2/')"
 test -n "$ASSET_PATH"
+ASSET_PATH="${ASSET_PATH#./}"
 case "$ASSET_PATH" in
   /*) ASSET_URL="${BASE_URL}${ASSET_PATH}" ;;
   *) ASSET_URL="${BASE_URL}/${ASSET_PATH}" ;;
 esac
 echo "Verifying embedded Web UI asset: ${ASSET_URL}"
-curl -fsSI "$ASSET_URL" | head -n 5
+ASSET_INFO="$(curl -fsSL -o /dev/null -w 'HTTP %{http_code} (%{size_download} bytes)' "$ASSET_URL")"
+echo "Asset fetch: ${ASSET_INFO}"
+grep -q '^HTTP 200 ' <<< "$ASSET_INFO"
 
 BUILDINFO="$(curl -fsS "${BASE_URL}/api/v1/status/buildinfo")"
 echo "Buildinfo: ${BUILDINFO}"
