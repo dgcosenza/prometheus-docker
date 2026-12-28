@@ -4,6 +4,15 @@ All notable changes to `dgcosenza/prometheus` are documented in this file.
 
 Maintained by **Daniel G. Cosenza from FNX Labs**.
 
+## [3.17.0] - 2026-12-28
+
+### Automated Daily Build
+- Verified components: Prometheus `3.17.0`, Prometheus Commit `09044a3c117f`, Go `1.27.5`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream status: refreshed base OS, dependencies, and supply-chain attestations.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (16 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/prometheus@sha256:ee0882fa9156b5bdbc2527d1a53489e92ec928b54854d45f881ab9a14e779b55` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
 ## [3.17.0] - 2026-12-27
 
 ### Automated Daily Build
