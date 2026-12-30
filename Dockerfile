@@ -42,7 +42,17 @@ RUN set -eux; \
     rm -f /tmp/prometheus-web-ui.tar.gz; \
     PREBUILT_ASSETS_STATIC_DIR=/tmp/prebuilt-ui/static ./scripts/compress_assets.sh; \
     rm -rf /tmp/prebuilt-ui /src/.git; \
-    GOWORK=off GOTOOLCHAIN=local go get golang.org/x/net@v0.65.0; \
+    GOWORK=off GOTOOLCHAIN=local go get \
+        golang.org/x/net@v0.65.0 \
+        go.opentelemetry.io/otel@v1.48.0 \
+        go.opentelemetry.io/otel/log@v1.48.0 \
+        go.opentelemetry.io/otel/metric@v1.48.0 \
+        go.opentelemetry.io/otel/sdk@v1.48.0 \
+        go.opentelemetry.io/otel/sdk/metric@v1.48.0 \
+        go.opentelemetry.io/otel/trace@v1.48.0 \
+        go.opentelemetry.io/otel/exporters/otlp/otlptrace@v1.48.0 \
+        go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc@v1.48.0 \
+        go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp@v1.48.0; \
     BUILD_DATE="${IMAGE_CREATED:-$(date -u +%Y%m%d-%H:%M:%S)}"; \
     LDFLAGS="-s -w \
         -X github.com/prometheus/common/version.Version=${PROMETHEUS_VERSION} \
