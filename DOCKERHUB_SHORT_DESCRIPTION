@@ -1,1 +1,1 @@
-Hardened rootless multi-arch Prometheus TSDB on Debian 13 (trixie-slim), 0 fixable CVEs, signed.
+Prometheus metrics collector, TSDB & PromQL alerting server. Rootless Debian 13, 0 fixable CVEs.
