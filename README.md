@@ -31,6 +31,8 @@
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
 
+> **What it is for (Observability & Alerts):** Cloud-native metrics collection server and time-series database (TSDB) that scrapes exporters, evaluates PromQL queries, and fires alerting rules.
+
 A hardened, source-built, multi-arch, rootless **Debian 13 (`trixie-slim`)** container image of [Prometheus](https://prometheus.io/), the open-source systems monitoring and time-series database (TSDB) with embedded Web UI and `promtool` CLI. Compiled natively as static Go binaries (`CGO_ENABLED=0`) from official `prometheus/prometheus` source with verified Web UI assets embedded and copied into a minimal flattened runtime stage. Maintained by **Daniel G. Cosenza from FNX Labs**.
 
 - **Docker Hub:** [`dgcosenza/prometheus`](https://hub.docker.com/r/dgcosenza/prometheus)
